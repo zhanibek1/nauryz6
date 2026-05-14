@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Nauryz Invite</title>
+
+        <style>
+            body {
+                font-family: Arial;
+                background-color: lightcyan;
+            }
+
+            #box {
+                width: 350px;
+                height: 500px;
+                border: 5px solid blue;
+                background-color: white;
+                margin-bottom: 30px;
+                overflow: hidden;
+            }
+
+            .top {
+                background-color: yellow;
+                width: 100%;
+                height: 100px;
+                position: relative;
+            }
+
+            #title {
+                position: absolute;
+                top: 30px;
+                left: 40px;
+                z-index: 3;
+                font-size: 30px;
+                color: red;
+            }
+
+            .main {
+                padding: 15px;
+                height: 350px;
+                overflow: scroll;
+            }
+
+            .row {
+                margin-bottom: 20px;
+            }
+
+            .bold {
+                font-weight: bold;
+                margin-right: 10px;
+            }
+
+            button {
+                margin: 5px;
+                padding: 10px;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <div id="box">
+            <div class="top">
+                <div id="title">NAURYZ PARTY</div>
+            </div>
+
+            <div class="main">
+                <h1 id="invite">Invitation</h1>
+
+                <div class="row">
+                    <span class="bold">Day:</span>
+                    <span>Friday, May 1</span>
+                </div>
+
+                <div class="row">
+                    <span class="bold">Place:</span>
+                    <span id="place">School yard (outside)</span>
+                </div>
+
+                <div class="row">
+                    <span class="bold">Location:</span>
+                    <span>Lyceum territory</span>
+                </div>
+
+                <p id="text">Welcome to our Nauryz celebration! we will play traditional games</p>
+                <p>Please come and have fun with us at the school territory</p>
+            </div>
+        </div>
+
+        <button onclick="changeText()">Change text</button>
+        <button onclick="hideText()">Hide</button>
+        <button onclick="showAlert()">Show alert</button>
+
+        <script>
+            function changeText() {
+                document.getElementById("invite").innerHTML = "See you at Nauryz!";
+            }
+
+            function hideText() {
+                document.getElementById("text").style.display = "none";
+            }
+
+            function showAlert() {
+                alert("Nauryz Party on Friday, May 1 at School yard");
+            }
+        </script>
+
+    </body>
+</html>
